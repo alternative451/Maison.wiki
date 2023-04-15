@@ -4,3 +4,5 @@
 
 [Question renovation](https://github.com/alternative451/Maison/wiki/Guide-renovation)
 
+[Guide renovation](https://github.com/alternative451/Maison/wiki/Guide-renovation)
+
